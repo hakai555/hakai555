@@ -1,16 +1,69 @@
-## Hi there 👋
 
-<!--
-**hakai555/hakai555** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm hakai 👋
 
-Here are some ideas to get you started:
+### IT Infrastructure Engineer | Corporate IT | AI Automation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+> Connecting Technology, AI and Creativity.
+
+## 👨‍💻 About Me
+
+約19年のIT業界経験を持つインフラエンジニア。
+インフラ設計・構築、クラウド、社内IT、業務自動化を中心に活動しています。
+
+- IT Infrastructure & Corporate IT
+- Cloud Infrastructure & Security
+- Mac & Windows Endpoint Management
+- AI-driven Workflow Automation
+- Anime, Manga & Creative Technology
+
+## 🛠️ Technical Skills
+
+| Category | Technologies |
+|---|---|
+| Cloud | Google Cloud, Microsoft Azure |
+| Infrastructure | Windows Server, Linux, VMware |
+| Identity | Active Directory |
+| Endpoint | macOS, Windows, Jamf Pro |
+| IT Asset Management | Snipe-IT |
+| Automation | Python, Google Apps Script, PowerShell |
+| Generative AI | Claude, Gemini, ChatGPT, Codex |
+| Development Tools | GitHub, VS Code |
+
+## 🚀 Experience & Projects
+
+- Enterprise Mac Migration
+- IT Asset Management Automation
+- Cloud Infrastructure Migration
+- Identity & Access Management
+- Cloud Cost Optimization
+- AI-powered Business Process Improvement
+- Technical Knowledge Sharing
+
+## 🔬 Personal Lab
+
+Currently exploring:
+
+- AI Agents & MCP
+- Infrastructure as Code
+- Terraform & Ansible
+- Automated IT Operations
+- Creative Application Development
+
+## 🌏 My Vision
+
+**Technology × AI × Creativity**
+
+テクノロジーによって人の可能性を広げ、
+クリエイティブな活動に集中できる環境をつくる。
+
+Building technology that empowers people to create.
+
+## 📚 Portfolio
+
+- Technical Projects — Coming Soon
+- Engineering Portfolio — Coming Soon
+- Digital Tomorrow — Coming Soon
+
+---
+
+*Keep Learning. Keep Building. Keep Creating.*
